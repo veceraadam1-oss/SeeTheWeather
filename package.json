@@ -1,0 +1,28 @@
+{
+  "name": "seetheweather",
+  "version": "1.0.0",
+  "description": "SeeTheWeather - A weather forecast application",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/veceraadam1-oss/SeeTheWeather.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/veceraadam1-oss/SeeTheWeather/issues"
+  },
+  "homepage": "https://github.com/veceraadam1-oss/SeeTheWeather#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  },
+  "devDependencies": {
+    "vite": "^8.4.5"
+  }
+}
